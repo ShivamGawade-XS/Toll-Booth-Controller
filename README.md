@@ -6,7 +6,7 @@
   <a href="https://github.com/ShivamGawade-XS/Toll-Booth-Controller/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License"></a>
 </p>
 
-A Verilog HDL toll booth controller implemented with a 3-state **Moore finite state machine (FSM)**. It detects a vehicle, waits for payment, opens the gate, and increments an 8-bit vehicle counter only after a paid vehicle completes passage.
+A Verilog HDL toll booth controller implemented with a 3-state **Moore finite state machine (FSM)**. It detects a vehicle, waits for payment, opens the gate, and increments an 8-bit vehicle counter.
 
 ---
 
@@ -142,6 +142,13 @@ Open ModelSim, change to the project directory, and enter:
 
 ```tcl
 cd C:/path/to/Toll-Booth-Controller
+do run.do
+```
+
+On this device, use:
+
+```tcl
+cd C:/Users/student/Desktop/Toll-Booth-Controller
 do run.do
 ```
 
